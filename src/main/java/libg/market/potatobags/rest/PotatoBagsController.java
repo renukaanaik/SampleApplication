@@ -41,6 +41,7 @@ public class PotatoBagsController {
 		}
 		List<PotatoBag> result = potatoBagsService.getListOfBagsInMarket(noOfBagsToReturn);
 		model.put("bagList",result);
+		System.out.println(model.get("bagList"));
 		return "potatobags";
 	}
 
